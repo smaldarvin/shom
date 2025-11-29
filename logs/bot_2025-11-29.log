@@ -1,0 +1,27 @@
+2025-11-29 00:10:09 | INFO     | 🤖 Starting polling...
+2025-11-29 00:10:09 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:10:09 | ERROR    | Expired check error: 'NoneType' object is not callable
+2025-11-29 00:10:39 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:11:09 | ERROR    | Expired check error: 'NoneType' object is not callable
+2025-11-29 00:11:09 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:11:39 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:12:09 | ERROR    | Expired check error: 'NoneType' object is not callable
+2025-11-29 00:12:09 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:12:39 | ERROR    | Auto check error: 'NoneType' object is not callable
+2025-11-29 00:15:33 | INFO     | 🚀 Starting bot...
+2025-11-29 00:15:33 | INFO     | ✅ Database connected
+2025-11-29 00:15:33 | INFO     | ✅ Redis connected
+2025-11-29 00:15:33 | WARNING  | ⚠️ No SMS API configured!
+2025-11-29 00:15:34 | INFO     | ✅ Bot commands set
+2025-11-29 00:15:34 | INFO     | ✅ Bot started successfully!
+2025-11-29 00:15:34 | INFO     | 🤖 Starting polling...
+2025-11-29 00:21:39 | INFO     | Payment approved: user 7647996166, amount 500000
+2025-11-29 19:03:31 | INFO     | 🔴 Shutting down...
+2025-11-29 19:03:31 | INFO     | 👋 Bot stopped!
+2025-11-29 20:11:05 | INFO     | 🚀 Starting bot...
+2025-11-29 20:11:05 | INFO     | ✅ Database connected
+2025-11-29 20:11:05 | INFO     | ✅ Redis connected
+2025-11-29 20:11:05 | WARNING  | ⚠️ No SMS API configured!
+2025-11-29 20:11:05 | INFO     | ✅ Bot commands set
+2025-11-29 20:11:05 | INFO     | ✅ Bot started successfully!
+2025-11-29 20:11:05 | INFO     | 🤖 Starting polling...

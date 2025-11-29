@@ -1,0 +1,7 @@
+aiogram==3.4.1
+asyncpg==0.29.0
+SQLAlchemy[asyncio]==2.0.25
+redis==5.0.1
+httpx==0.26.0
+python-dotenv==1.0.0
+loguru==0.7.2
